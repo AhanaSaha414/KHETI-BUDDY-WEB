@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kheti-Buddy | AI Features for Farmers</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="features.css">
+</head>
+<body>
+
+    <div class="scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></div>
+
+    <!-- Header (same as home) -->
+    <header class="sticky top-0 z-50 glass-header shadow-sm">
+        <div class="container mx-auto px-5 md:px-8 py-4 flex flex-wrap justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-leaf text-3xl text-green-600"></i>
+                <span class="font-extrabold text-2xl tracking-tight text-green-800">Kheti<span class="text-yellow-600">Buddy</span></span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-gray-700 font-medium">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link active-page">Features</a>
+                <a href="impact.html" class="nav-link">Impact</a>
+                <a href="demo.html" class="nav-link">Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page header with gradient -->
+        <section class="bg-gradient-to-br from-green-50 to-white py-20">
+            <div class="container mx-auto px-6 text-center" data-aos="fade-down">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-gray-800">Powerful <span class="text-green-600">Features</span></h1>
+                <div class="w-24 h-1 bg-green-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-5 max-w-2xl mx-auto text-lg">AI-Driven Advisory • Smart Irrigation • Market Linkage • Multilingual Voice Assistant</p>
+            </div>
+        </section>
+
+        <!-- Features grid (8 cards) -->
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid sm:grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="0">
+                    <div class="feature-icon"><i class="fas fa-seedling text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">AI Crop Advisory</h3>
+                    <p class="text-gray-600 mt-2">Personalized crop recommendations using satellite weather data, climate trends, and real-time conditions. Increases yield & reduces losses.</p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="80">
+                    <div class="feature-icon"><i class="fas fa-tachometer-alt text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Soil Health Monitoring</h3>
+                    <p class="text-gray-600 mt-2">IoT sensors analyze pH, moisture, nutrient levels — precise fertilization recommendations to cut costs and prevent overuse.</p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="160">
+                    <div class="feature-icon"><i class="fas fa-tint text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Smart Irrigation</h3>
+                    <p class="text-gray-600 mt-2">AI-driven water scheduling based on forecasts & crop needs. Integrates solar-powered drip irrigation for sustainability.</p>
+                </div>
+                <!-- Feature 4 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="240">
+                    <div class="feature-icon"><i class="fas fa-bug text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Pest & Disease Detection</h3>
+                    <p class="text-gray-600 mt-2">Image recognition to detect outbreaks early, providing organic solutions & step-by-step guidance.</p>
+                </div>
+                <!-- Feature 5 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="320">
+                    <div class="feature-icon"><i class="fas fa-cloud-sun-rain text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Weather & Disaster Alerts</h3>
+                    <p class="text-gray-600 mt-2">Real-time SMS & WhatsApp warnings for climate disruptions, helping farmers take preventive actions.</p>
+                </div>
+                <!-- Feature 6 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon"><i class="fas fa-chart-line text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Market Linkage & AI Pricing</h3>
+                    <p class="text-gray-600 mt-2">Predicts fair prices, removes middlemen, offers transparent digital trade and direct buyer connections.</p>
+                </div>
+                <!-- Feature 7 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="480">
+                    <div class="feature-icon"><i class="fas fa-microphone-alt text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Multilingual Voice Assistant</h3>
+                    <p class="text-gray-600 mt-2">Voice-based chatbot for Hindi + 12+ regional languages. Works even in low-network areas.</p>
+                </div>
+                <!-- Feature 8 -->
+                <div class="feature-card group" data-aos="fade-up" data-aos-delay="560">
+                    <div class="feature-icon"><i class="fas fa-file-invoice-dollar text-3xl text-green-600"></i></div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-4">Government Scheme Integration</h3>
+                    <p class="text-gray-600 mt-2">Matches farmers with subsidies, insurance & financial aid based on crop type, region, and landholding.</p>
+                </div>
+            </div>
+
+            <!-- USP Section (modern card) -->
+            <div class="mt-24 bg-gradient-to-br from-green-50 to-white rounded-3xl shadow-xl p-8 md:p-12 border border-green-100" data-aos="flip-up">
+                <h3 class="text-3xl md:text-4xl font-bold text-center text-green-800 mb-8">🚀 Unique Selling Propositions</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                    <div>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto"><i class="fas fa-robot text-2xl text-green-600"></i></div>
+                        <p class="font-semibold mt-3 text-lg">24/7 AI Chatbot Access</p>
+                        <small class="text-gray-500">Hyper-personalized</small>
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto"><i class="fas fa-cloud-sun-rain text-2xl text-green-600"></i></div>
+                        <p class="font-semibold mt-3 text-lg">Real-time Weather & Pest Alerts</p>
+                        <small class="text-gray-500">SMS/WhatsApp warnings</small>
+                    </div>
+                    <div>
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto"><i class="fas fa-chart-simple text-2xl text-green-600"></i></div>
+                        <p class="font-semibold mt-3 text-lg">Market Price Prediction</p>
+                        <small class="text-gray-500">Direct buyer access</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (same as home) -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-green-800/40">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex md:justify-between md:items-start gap-8">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-center justify-center md:justify-start gap-2 mb-3"><i class="fas fa-seedling text-green-400 text-2xl"></i><span class="font-bold text-white text-xl">KHETI-BUDDY</span></div>
+                <p class="text-sm max-w-xs mx-auto md:mx-0">Empowering small & marginal farmers with AI-driven agricultural solutions.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 text-sm">
+                <div><i class="fas fa-globe mr-1 text-green-400"></i> AI | IoT | Big Data</div>
+                <div><i class="fab fa-github mr-1"></i> Open Source</div>
+                <div><i class="fas fa-mobile-alt mr-1"></i> MVP on Figma</div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-gray-500 pt-8 border-t border-gray-800 mt-8">&copy; 2025 Kheti-Buddy — Cultivating Tomorrow's Harvest</div>
+    </footer>
+
+    <script src="features.js"></script>
+</body>
+</html>

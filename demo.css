@@ -1,0 +1,174 @@
+/* ===== Global ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background: #FEFEF5;
+    color: #1f2e1a;
+    overflow-x: hidden;
+}
+h1, h2, h3, h4 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 700;
+}
+
+/* ===== Header ===== */
+.glass-header {
+    background: rgba(255, 255, 245, 0.96);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(100, 150, 100, 0.2);
+}
+.nav-link {
+    position: relative;
+    font-weight: 500;
+    transition: 0.2s;
+    text-decoration: none;
+    color: #2d4a2c;
+    padding: 0.25rem 0.75rem;
+    border-radius: 2rem;
+}
+.nav-link::after {
+    content: '';
+    position: absolute;
+    bottom: -4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0%;
+    height: 2px;
+    background: #eab308;
+    border-radius: 2px;
+    transition: width 0.25s;
+}
+.nav-link:hover::after,
+.nav-link.active-page::after {
+    width: 80%;
+}
+.active-page {
+    background: #e9f5e9;
+    color: #2d6a2f !important;
+}
+
+/* ===== Modern Cards (exactly like Features page) ===== */
+.modern-card {
+    background: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 15px 35px -12px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    border: 1px solid rgba(100,150,100,0.15);
+}
+.modern-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 40px -15px rgba(0,0,0,0.1);
+    border-color: #88b04b;
+}
+
+/* Card Icons - gradient backgrounds */
+.card-icon {
+    width: 80px;
+    height: 80px;
+    border-radius: 1.8rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    transition: transform 0.2s;
+}
+.modern-card:hover .card-icon {
+    transform: scale(1.05);
+}
+.purple-gradient {
+    background: linear-gradient(145deg, #f3e8ff, #e9d5ff);
+}
+.red-gradient {
+    background: linear-gradient(145deg, #fee2e2, #fecaca);
+}
+.gray-gradient {
+    background: linear-gradient(145deg, #f3f4f6, #e5e7eb);
+}
+
+/* Modern Buttons */
+.modern-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1.5rem;
+    padding: 0.7rem 1.8rem;
+    border-radius: 3rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    text-decoration: none;
+    gap: 0.5rem;
+}
+.modern-btn:hover {
+    transform: translateY(-2px);
+    gap: 0.75rem;
+}
+.btn-purple {
+    background: #7c3aed;
+    color: white;
+}
+.btn-purple:hover {
+    background: #6d28d9;
+}
+.btn-red {
+    background: #dc2626;
+    color: white;
+}
+.btn-red:hover {
+    background: #b91c1c;
+}
+.btn-gray {
+    background: #1f2937;
+    color: white;
+}
+.btn-gray:hover {
+    background: #111827;
+}
+
+/* ===== Scroll to Top ===== */
+.scroll-top {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    background: #2B7A3E;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.2s;
+    z-index: 99;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.scroll-top.show {
+    opacity: 1;
+    visibility: visible;
+}
+.scroll-top:hover {
+    background: #1b5a2a;
+    transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+footer a {
+    transition: color 0.2s;
+    text-decoration: none;
+}
+footer a:hover {
+    color: #facc15;
+}
+::selection {
+    background: #c8e6d9;
+    color: #0a2e1a;
+}

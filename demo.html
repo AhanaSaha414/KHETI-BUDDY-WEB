@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kheti-Buddy | Demo & Resources</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+
+    <div class="scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></div>
+
+    <!-- Header (consistent with all pages) -->
+    <header class="sticky top-0 z-50 glass-header shadow-sm">
+        <div class="container mx-auto px-5 md:px-8 py-4 flex flex-wrap justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-leaf text-3xl text-green-600"></i>
+                <span class="font-extrabold text-2xl tracking-tight text-green-800">Kheti<span class="text-yellow-600">Buddy</span></span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-gray-700 font-medium">
+                <a href="home.html" class="nav-link">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="impact.html" class="nav-link">Impact</a>
+                <a href="demo.html" class="nav-link active-page">Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header (same style as Features & Impact) -->
+        <section class="bg-gradient-to-br from-green-50 to-white py-20">
+            <div class="container mx-auto px-6 text-center" data-aos="fade-down">
+                <h1 class="text-5xl md:text-6xl font-extrabold text-gray-800">Prototype & <span class="text-green-600">Resources</span></h1>
+                <div class="w-24 h-1 bg-green-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-5 max-w-2xl mx-auto text-lg">Explore our MVP design, demo video, and open-source repository</p>
+            </div>
+        </section>
+
+        <!-- Cards Grid (modern, matching Features cards) -->
+        <div class="container mx-auto px-6 py-20">
+            <div class="grid md:grid-cols-2 gap-10">
+                <!-- Figma Card -->
+                <div class="modern-card group" data-aos="flip-left">
+                    <div class="card-icon purple-gradient">
+                        <i class="fab fa-figma text-3xl text-purple-700"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-5">Interactive MVP Design</h3>
+                    <p class="text-gray-500 mt-2">Figma prototype showcasing the full farmer journey — from crop advisory to market linkage.</p>
+                    <a href="https://www.figma.com/design/sNBeMb5rRomgOeNiYpQhiH/Agriculture-MyL-Produce-App-(Community)?node-id=0-1&p=f&t=uTjOBpKIXBK9I6Oh-0" target="_blank" rel="noopener" class="modern-btn btn-purple">Open Figma <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+
+                <!-- YouTube Card -->
+                <div class="modern-card group" data-aos="flip-right">
+                    <div class="card-icon red-gradient">
+                        <i class="fab fa-youtube text-3xl text-red-700"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-5">Demo Video (3 min)</h3>
+                    <p class="text-gray-500 mt-2">Watch how Kheti-Buddy works — AI voice, pest detection, price prediction & alerts.</p>
+                    <a href="https://youtu.be/4yJ2f6RbK8?feature=shared" target="_blank" rel="noopener" class="modern-btn btn-red">Watch on YouTube <i class="fas fa-arrow-right ml-2"></i></a>
+                </div>
+
+                <!-- GitHub Card (spans full width) -->
+                <div class="md:col-span-2 modern-card group" data-aos="fade-up">
+                    <div class="card-icon gray-gradient">
+                        <i class="fab fa-github text-3xl text-gray-800"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-gray-800 mt-5">GitHub Repository</h3>
+                    <p class="text-gray-500 mt-2 max-w-lg mx-auto">Open-source codebase, architecture docs, and AI models. Star & contribute!</p>
+                    <a href="https://github.com/AhanaSaha414/Kheti-Buddy" target="_blank" rel="noopener" class="modern-btn btn-gray">Star on GitHub <i class="fas fa-star ml-2"></i></a>
+                </div>
+            </div>
+
+            <!-- Team Info Banner (matching impact page style) -->
+            <div class="mt-20 bg-gradient-to-r from-green-50 to-emerald-100 rounded-2xl p-8 text-center shadow-md" data-aos="fade-up">
+                <i class="fas fa-users text-green-700 text-4xl mb-3"></i>
+                <p class="font-medium text-gray-800 text-lg">Team: Kheti-Buddy | Team Leader: Ahana Saha | Problem: Empowering Small & Marginal Farmers with AI-Driven Solutions</p>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer (consistent) -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-green-800/40">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex md:justify-between md:items-start gap-8">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-center justify-center md:justify-start gap-2 mb-3"><i class="fas fa-seedling text-green-400 text-2xl"></i><span class="font-bold text-white text-xl">KHETI-BUDDY</span></div>
+                <p class="text-sm max-w-xs mx-auto md:mx-0">Empowering small & marginal farmers with AI-driven agricultural solutions.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 text-sm">
+                <div><i class="fas fa-globe mr-1 text-green-400"></i> AI | IoT | Big Data</div>
+                <div><i class="fab fa-github mr-1"></i> Open Source</div>
+                <div><i class="fas fa-mobile-alt mr-1"></i> MVP on Figma</div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-gray-500 pt-8 border-t border-gray-800 mt-8">&copy; 2025 Kheti-Buddy — Cultivating Tomorrow's Harvest</div>
+    </footer>
+
+    <script src="demo.js"></script>
+</body>
+</html>

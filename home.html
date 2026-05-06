@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kheti-Buddy | Smart Farming for Small Farmers</title>
+    <!-- Google Fonts: Outfit + Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- AOS Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+    <div class="scroll-top" id="scrollTopBtn"><i class="fas fa-arrow-up"></i></div>
+
+    <!-- Header -->
+    <header class="sticky top-0 z-50 glass-header shadow-sm">
+        <div class="container mx-auto px-5 md:px-8 py-4 flex flex-wrap justify-between items-center">
+            <div class="flex items-center gap-2">
+                <i class="fas fa-leaf text-3xl text-green-600"></i>
+                <span class="font-extrabold text-2xl tracking-tight text-green-800">Kheti<span class="text-yellow-600">Buddy</span></span>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-gray-700 font-medium">
+                <a href="home.html" class="nav-link active-page">Home</a>
+                <a href="features.html" class="nav-link">Features</a>
+                <a href="impact.html" class="nav-link">Impact</a>
+                <a href="demo.html" class="nav-link">Demo</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section – asymmetric, with floating elements -->
+        <section class="relative overflow-hidden bg-gradient-hero pt-20 pb-28 md:pt-32 md:pb-40">
+            <div class="absolute inset-0 pointer-events-none">
+                <div class="floating-shape shape-1"></div>
+                <div class="floating-shape shape-2"></div>
+                <div class="floating-shape shape-3"></div>
+            </div>
+            <div class="container mx-auto px-6 relative z-10">
+                <div class="max-w-4xl mx-auto text-center md:text-left md:flex md:justify-between md:items-center gap-12">
+                    <div class="md:w-1/2" data-aos="fade-right">
+                        <div class="inline-block bg-white/20 backdrop-blur-sm rounded-full px-4 py-1.5 text-sm font-semibold text-yellow-200 mb-6">
+                            <i class="fas fa-robot mr-2"></i> AI-Powered • 100% Free
+                        </div>
+                        <h1 class="text-5xl md:text-6xl lg:text-7xl font-extrabold leading-tight text-white">
+                            Smart Farming, <br><span class="text-yellow-300">Empowered Farmers</span>
+                        </h1>
+                        <p class="text-lg md:text-xl text-white/80 mt-6 max-w-lg">Real-time crop insights, market prices, and government schemes — all in one app, in your language.</p>
+                        <div class="flex flex-wrap gap-4 mt-8">
+                            <a href="https://www.figma.com/design/sNBeMb5rRomgOeNiYpQhiH/Agriculture-MyL-Produce-App-(Community)?node-id=0-1&p=f&t=uTjOBpKIXBK9I6Oh-0" target="_blank" rel="noopener" class="btn-primary inline-flex items-center gap-2 bg-yellow-400 hover:bg-yellow-500 text-green-900 font-bold py-3 px-8 rounded-full shadow-lg transition-all"><i class="fab fa-android text-xl"></i> Explore App</a>
+                            <a href="https://youtu.be/4yJ2f6RbK8?feature=shared" target="_blank" rel="noopener noreferrer" class="btn-secondary inline-flex items-center gap-2 bg-white/20 backdrop-blur-sm border border-white/30 hover:bg-white/30 text-white py-3 px-7 rounded-full transition-all"><i class="fas fa-play-circle"></i> Watch Demo</a>
+                        </div>
+                    </div>
+                    <div class="md:w-1/2 mt-12 md:mt-0" data-aos="fade-left">
+                        <div class="relative">
+                            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-6 border border-white/20 shadow-2xl">
+                                <div class="flex items-center gap-3 mb-4">
+                                    <i class="fas fa-chart-line text-3xl text-yellow-300"></i>
+                                    <span class="text-white font-semibold">Live farmer insights</span>
+                                </div>
+                                <div class="space-y-3 text-white/90">
+                                    <div class="flex justify-between"><span>🌾 Wheat price (today)</span><span class="font-bold">₹2,450/quintal</span></div>
+                                    <div class="flex justify-between"><span>💧 Soil moisture (avg)</span><span class="font-bold">42% | Ideal</span></div>
+                                    <div class="flex justify-between"><span>🐛 Pest alert</span><span class="font-bold">Low risk this week</span></div>
+                                </div>
+                                <div class="mt-6 text-center text-xs text-white/60">Powered by AI & local weather data</div>
+                            </div>
+                            <div class="absolute -top-6 -right-6 w-24 h-24 bg-yellow-400/20 rounded-full blur-2xl"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Trust Bar -->
+        <section class="bg-white py-12 border-b border-green-100">
+            <div class="container mx-auto px-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div data-aos="zoom-in"><div class="text-3xl font-bold text-green-700 count-up" data-target="126">0</div><div class="text-gray-500">M+ small farmers</div></div>
+                    <div data-aos="zoom-in" data-aos-delay="100"><div class="text-3xl font-bold text-green-700 count-up" data-target="30">0</div><div class="text-gray-500">% water saved</div></div>
+                    <div data-aos="zoom-in" data-aos-delay="200"><div class="text-3xl font-bold text-green-700 count-up" data-target="25">0</div><div class="text-gray-500">% yield increase</div></div>
+                    <div data-aos="zoom-in" data-aos-delay="300"><div class="text-3xl font-bold text-green-700 count-up" data-target="12">0</div><div class="text-gray-500">regional languages</div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Core Solutions – modern cards with gradient borders -->
+        <section class="py-24 bg-gradient-to-b from-white to-green-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-2xl mx-auto mb-16" data-aos="fade-up">
+                    <h2 class="text-4xl md:text-5xl font-bold text-gray-800">Everything a farmer needs, <span class="text-green-600">in one place</span></h2>
+                    <div class="w-24 h-1 bg-green-500 mx-auto mt-4 rounded-full"></div>
+                    <p class="text-gray-600 mt-4">AI, IoT, and market access — built for smallholder farmers.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                    <div class="modern-card group" data-aos="flip-left" data-aos-delay="100">
+                        <div class="card-icon"><i class="fas fa-headset text-3xl text-green-600"></i></div>
+                        <h3 class="text-xl font-bold mt-4">24/7 Voice AI</h3>
+                        <p class="text-gray-600 mt-2">Chatbot & voice support in 12+ languages, works offline.</p>
+                        <div class="card-link">Learn more →</div>
+                    </div>
+                    <div class="modern-card group" data-aos="flip-left" data-aos-delay="200">
+                        <div class="card-icon"><i class="fas fa-microchip text-3xl text-green-600"></i></div>
+                        <h3 class="text-xl font-bold mt-4">Smart IoT Farming</h3>
+                        <p class="text-gray-600 mt-2">Soil sensors, pest prediction, drip irrigation scheduling.</p>
+                        <div class="card-link">Learn more →</div>
+                    </div>
+                    <div class="modern-card group" data-aos="flip-left" data-aos-delay="300">
+                        <div class="card-icon"><i class="fas fa-chart-line text-3xl text-green-600"></i></div>
+                        <h3 class="text-xl font-bold mt-4">Market & Price</h3>
+                        <p class="text-gray-600 mt-2">Direct buyer linkage, fair price predictions, no middlemen.</p>
+                        <div class="card-link">Learn more →</div>
+                    </div>
+                    <div class="modern-card group" data-aos="flip-left" data-aos-delay="400">
+                        <div class="card-icon"><i class="fas fa-file-invoice-dollar text-3xl text-green-600"></i></div>
+                        <h3 class="text-xl font-bold mt-4">Govt Schemes</h3>
+                        <p class="text-gray-600 mt-2">Auto-match subsidies, insurance, and financial aid.</p>
+                        <div class="card-link">Learn more →</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works – 3 steps -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-14" data-aos="fade-up">
+                    <h2 class="text-4xl font-bold text-gray-800">Simple, <span class="text-green-600">powerful</span> journey</h2>
+                    <div class="w-20 h-1 bg-green-500 mx-auto mt-3 rounded-full"></div>
+                </div>
+                <div class="grid md:grid-cols-3 gap-12">
+                    <div class="text-center" data-aos="fade-up">
+                        <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto text-3xl font-bold text-green-700">1</div>
+                        <h3 class="text-xl font-bold mt-4">Download & Sign up</h3>
+                        <p class="text-gray-500">Available on Android, simple registration with mobile number.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="100">
+                        <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto text-3xl font-bold text-green-700">2</div>
+                        <h3 class="text-xl font-bold mt-4">Add your farm</h3>
+                        <p class="text-gray-500">Crop type, land size, location – get personalised advice.</p>
+                    </div>
+                    <div class="text-center" data-aos="fade-up" data-aos-delay="200">
+                        <div class="w-20 h-20 bg-green-100 rounded-full flex items-center justify-center mx-auto text-3xl font-bold text-green-700">3</div>
+                        <h3 class="text-xl font-bold mt-4">Grow smarter</h3>
+                        <p class="text-gray-500">Real‑time alerts, market prices, and scheme updates.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial / Quote -->
+        <section class="py-20 bg-green-700 text-white">
+            <div class="container mx-auto px-6 text-center max-w-3xl" data-aos="zoom-in">
+                <i class="fas fa-quote-left text-5xl text-yellow-300 opacity-50 mb-4"></i>
+                <p class="text-xl md:text-2xl font-light">"The Idea of KHETI-BUDDY make me believe that this can save us from different calamatic situations.The idea is really very good. </p>
+                <div class="mt-6 font-semibold">— Ramesh Kaka., small farmer, Bankura</div>
+                <div class="flex justify-center gap-1 mt-2 text-yellow-300"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+            </div>
+        </section>
+
+        <!-- Final CTA -->
+        <section class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800">Ready to transform your farming?</h2>
+                <p class="text-gray-600 mt-2">Join thousands of farmers already using Kheti-Buddy.</p>
+                <a href="https://www.figma.com/design/sNBeMb5rRomgOeNiYpQhiH/Agriculture-MyL-Produce-App-(Community)?node-id=0-1&p=f&t=uTjOBpKIXBK9I6Oh-0" target="_blank" rel="noopener" class="inline-block mt-8 bg-green-600 hover:bg-green-700 text-white font-bold py-4 px-10 rounded-full shadow-lg transition transform hover:scale-105">Get Started →</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer (same as before) -->
+    <footer class="bg-gray-900 text-gray-300 py-12 border-t border-green-800/40">
+        <div class="container mx-auto px-6 text-center md:text-left md:flex md:justify-between md:items-start gap-8">
+            <div class="mb-6 md:mb-0">
+                <div class="flex items-center justify-center md:justify-start gap-2 mb-3"><i class="fas fa-seedling text-green-400 text-2xl"></i><span class="font-bold text-white text-xl">KHETI-BUDDY</span></div>
+                <p class="text-sm max-w-xs mx-auto md:mx-0">Empowering small & marginal farmers with AI-driven agricultural solutions.</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-8 text-sm">
+                <div><i class="fas fa-globe mr-1 text-green-400"></i> AI | IoT | Big Data</div>
+                <div><i class="fab fa-github mr-1"></i> Open Source</div>
+                <div><i class="fas fa-mobile-alt mr-1"></i> MVP on Figma</div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-gray-500 pt-8 border-t border-gray-800 mt-8">&copy; 2025 Kheti-Buddy — Cultivating Tomorrow's Harvest</div>
+    </footer>
+
+    <script src="home.js"></script>
+    
+</body>
+</html>
